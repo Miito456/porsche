@@ -1,0 +1,82 @@
+:root {
+  --space-3xs: 2px;
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+  --space-2xl: 64px;
+  --space-3xl: 96px;
+  --space-4xl: 128px;
+
+  --text-xs: 0.8125rem;
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.1875rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 2.05rem;
+  --text-display: clamp(3rem, 5.4vw + 0.75rem, 5.5rem);
+  --text-section: clamp(2rem, 2.8vw + 0.85rem, 3.35rem);
+  --text-title: clamp(1.3rem, 0.75vw + 0.9rem, 1.65rem);
+  --text-lead: clamp(1.0625rem, 0.4vw + 0.95rem, 1.3125rem);
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in: cubic-bezier(0.7, 0, 0.84, 0);
+  --dur-micro: 140ms;
+  --dur-short: 240ms;
+  --dur-long: 420ms;
+
+  --color-paper: oklch(96.5% 0.005 85);
+  --color-paper-2: oklch(99.2% 0.002 85);
+  --color-paper-3: oklch(92.8% 0.007 85);
+  --color-ink: oklch(15.5% 0.004 260);
+  --color-ink-2: oklch(34% 0.006 260);
+  --color-muted: oklch(45% 0.008 260);
+  --color-rule: oklch(87.5% 0.008 85);
+  --color-rule-strong: oklch(74% 0.01 85);
+
+  --color-dark: oklch(12.5% 0.005 260);
+  --color-dark-surface: oklch(21.5% 0.007 260);
+  --color-dark-ink: oklch(97% 0.004 85);
+  --color-dark-muted: oklch(80% 0.007 85);
+  --color-dark-rule: oklch(28% 0.006 260);
+  --color-scrim-strong: oklch(10% 0.005 260 / 0.92);
+  --color-scrim-mid: oklch(10% 0.005 260 / 0.56);
+  --color-scrim-top: oklch(10% 0.005 260 / 0.32);
+
+  --color-accent: oklch(46% 0.195 22);
+  --color-accent-hover: oklch(39% 0.185 22);
+  --color-accent-ink: oklch(99% 0.002 85);
+  --color-focus: oklch(15.5% 0.004 260);
+  --color-focus-dark: oklch(97% 0.004 85);
+
+  --color-error: oklch(46% 0.195 22);
+  --color-success: oklch(43% 0.125 150);
+
+  --color-swatch-crayon: oklch(79% 0.011 85);
+  --color-swatch-jet: oklch(20% 0.005 260);
+  --color-swatch-guards: oklch(46% 0.195 22);
+
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-outlier: var(--font-body);
+
+  --container: 1320px;
+  --gutter: 48px;
+  --gap-columns: 40px;
+  --section-gap-s: 96px;
+  --section-gap: 120px;
+  --section-gap-l: 144px;
+
+  --radius-sm: 2px;
+  --radius-card: 4px;
+  --radius-pill: 999px;
+  --rule-hair: 1px;
+
+  --tracking-display: -0.04em;
+
+  --z-base: 1;
+  --z-raised: 10;
+  --z-sticky-nav: 300;
+}

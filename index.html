@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zentrum Stuttgart, Showroom Porsche</title>
+  <meta name="description" content="Showroom y configurador de modelos Porsche 911 GT3, Taycan Turbo GT y 718 Spyder RS.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="wordmark" href="#inicio">Zentrum Stuttgart</a>
+      <nav aria-label="Principal">
+        <ul class="nav-links">
+          <li><a href="#modelos">Modelos</a></li>
+          <li><a href="#configurador">Atelier</a></li>
+          <li><a href="#servicios">Showroom</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-primary" href="#visita">Reservar prueba</a>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section id="inicio" class="hero" aria-labelledby="hero-heading">
+      <div class="hero-backdrop" aria-hidden="true">
+        <img
+          src="./images/hero-911-gt3.jpg"
+          alt=""
+          width="1408"
+          height="768"
+          fetchpriority="high"
+        >
+      </div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <div class="hero-layout">
+          <div class="hero-copy">
+            <h1 id="hero-heading" class="hero-title">911 GT3. Nacido en circuito.</h1>
+            <p class="hero-lead">Motor bóxer atmosférico de 510 CV disponible para entrega inmediata.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#modelos">Explorar inventario</a>
+              <a class="btn btn-dark-outline" href="#configurador">Abrir Atelier</a>
+            </div>
+          </div>
+
+          <dl class="hero-telemetry" aria-label="Especificaciones principales del 911 GT3">
+            <div class="spec-item">
+              <dt>Potencia</dt>
+              <dd>510 CV</dd>
+            </div>
+            <div class="spec-item">
+              <dt>0 a 100 km/h</dt>
+              <dd>3,4 s</dd>
+            </div>
+            <div class="spec-item">
+              <dt>Velocidad máxima</dt>
+              <dd>318 km/h</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section id="modelos" class="section" aria-labelledby="modelos-heading">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="modelos-heading" class="section-title">Inventario seleccionado</h2>
+          <div class="filter-group" role="group" aria-label="Filtrar modelos por propulsión">
+            <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">Todos</button>
+            <button type="button" class="filter-btn" data-filter="combustion" aria-pressed="false">Atmosférico</button>
+            <button type="button" class="filter-btn" data-filter="electric" aria-pressed="false">Eléctrico</button>
+          </div>
+        </div>
+
+        <div class="inventory-list" id="inventory-list">
+          <article class="model-row model-row-featured" data-category="combustion">
+            <div class="model-media">
+              <img
+                src="./images/hero-911-gt3.jpg"
+                alt="Porsche 911 GT3 color Crayón con alerón trasero tipo cuello de cisne en galería de hormigón"
+                width="1408"
+                height="768"
+                loading="lazy"
+              >
+            </div>
+            <div class="model-info">
+              <div class="model-featured-left">
+                <div class="model-top">
+                  <h3 class="model-name">Porsche 911 GT3</h3>
+                  <span class="model-price">228.500 €</span>
+                </div>
+                <p class="model-desc">Seis cilindros bóxer de 4,0 litros con eje delantero de doble horquilla y chasis calibrado para precisión en pista y carretera.</p>
+              </div>
+              <div class="model-featured-right">
+                <dl class="model-specs">
+                  <div>
+                    <dt>Potencia</dt>
+                    <dd>510 CV</dd>
+                  </div>
+                  <div>
+                    <dt>0 a 100 km/h</dt>
+                    <dd>3,4 s</dd>
+                  </div>
+                  <div>
+                    <dt>Transmisión</dt>
+                    <dd>PDK 7 vel.</dd>
+                  </div>
+                  <div>
+                    <dt>Entrega</dt>
+                    <dd>Inmediata</dd>
+                  </div>
+                </dl>
+                <div class="model-actions">
+                  <button type="button" class="btn btn-primary" data-configure-model="911-gt3">Configurar unidad</button>
+                  <a class="btn btn-secondary" href="#visita" data-select-booking="Porsche 911 GT3">Solicitar visita</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="model-row" data-category="electric">
+            <div class="model-media">
+              <img
+                src="./images/taycan-turbo-gt.jpg"
+                alt="Porsche Taycan Turbo GT en Negro Jet metalizado frente a pabellón de hormigón"
+                width="1200"
+                height="900"
+                loading="lazy"
+              >
+            </div>
+            <div class="model-info">
+              <div class="model-top">
+                <h3 class="model-name">Taycan Turbo GT</h3>
+                <span class="model-price">248.600 €</span>
+              </div>
+              <p class="model-desc">Arquitectura eléctrica de 800 voltios con suspensión Porsche Active Ride y par instantáneo controlado por carburo de silicio.</p>
+              <dl class="model-specs">
+                <div>
+                  <dt>Potencia</dt>
+                  <dd>789 CV</dd>
+                </div>
+                <div>
+                  <dt>0 a 100 km/h</dt>
+                  <dd>2,2 s</dd>
+                </div>
+                <div>
+                  <dt>Tracción</dt>
+                  <dd>Integral</dd>
+                </div>
+                <div>
+                  <dt>Entrega</dt>
+                  <dd>Bajo pedido</dd>
+                </div>
+              </dl>
+              <div class="model-actions">
+                <button type="button" class="btn btn-primary" data-configure-model="taycan-turbo-gt">Configurar unidad</button>
+                <a class="btn btn-secondary" href="#visita" data-select-booking="Porsche Taycan Turbo GT">Solicitar visita</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="model-row" data-category="combustion">
+            <div class="model-media">
+              <img
+                src="./images/spyder-rs.jpg"
+                alt="Porsche 718 Spyder RS descapotable en Rojo Guardia dentro de patio minimalista"
+                width="1200"
+                height="900"
+                loading="lazy"
+              >
+            </div>
+            <div class="model-info">
+              <div class="model-top">
+                <h3 class="model-name">718 Spyder RS</h3>
+                <span class="model-price">180.080 €</span>
+              </div>
+              <p class="model-desc">Motor central atmosférico hasta 9.000 rpm combinado con capota manual ultraligera para una conducción abierta sin filtros.</p>
+              <dl class="model-specs">
+                <div>
+                  <dt>Potencia</dt>
+                  <dd>500 CV</dd>
+                </div>
+                <div>
+                  <dt>0 a 100 km/h</dt>
+                  <dd>3,4 s</dd>
+                </div>
+                <div>
+                  <dt>Peso DIN</dt>
+                  <dd>1.410 kg</dd>
+                </div>
+                <div>
+                  <dt>Entrega</dt>
+                  <dd>Inmediata</dd>
+                </div>
+              </dl>
+              <div class="model-actions">
+                <button type="button" class="btn btn-primary" data-configure-model="718-spyder-rs">Configurar unidad</button>
+                <a class="btn btn-secondary" href="#visita" data-select-booking="Porsche 718 Spyder RS">Solicitar visita</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="configurador" class="atelier-band" aria-labelledby="atelier-heading">
+      <div class="container">
+        <div class="atelier-head">
+          <h2 id="atelier-heading" class="atelier-title">Atelier de especificación</h2>
+          <p class="atelier-note">Selecciona modelo, pintura exterior y paquete técnico para preparar tu ficha de showroom.</p>
+        </div>
+
+        <div class="atelier-grid">
+          <div class="config-controls">
+            <fieldset class="control-group">
+              <legend class="control-label">Modelo base</legend>
+              <div class="choice-row">
+                <button type="button" class="choice-btn" data-cfg-model="911-gt3" aria-pressed="true">
+                  <span class="choice-title">911 GT3</span>
+                  <span class="choice-meta">228.500 €</span>
+                </button>
+                <button type="button" class="choice-btn" data-cfg-model="taycan-turbo-gt" aria-pressed="false">
+                  <span class="choice-title">Taycan Turbo GT</span>
+                  <span class="choice-meta">248.600 €</span>
+                </button>
+                <button type="button" class="choice-btn" data-cfg-model="718-spyder-rs" aria-pressed="false">
+                  <span class="choice-title">718 Spyder RS</span>
+                  <span class="choice-meta">180.080 €</span>
+                </button>
+              </div>
+            </fieldset>
+
+            <fieldset class="control-group">
+              <legend class="control-label">Pintura exterior</legend>
+              <div class="choice-row">
+                <button type="button" class="choice-btn" data-cfg-paint="crayon" aria-pressed="true">
+                  <span class="swatch-chip swatch-crayon" aria-hidden="true"></span>
+                  <span class="choice-title">Crayón</span>
+                  <span class="choice-meta">+ 3.850 €</span>
+                </button>
+                <button type="button" class="choice-btn" data-cfg-paint="jet" aria-pressed="false">
+                  <span class="swatch-chip swatch-jet" aria-hidden="true"></span>
+                  <span class="choice-title">Negro Jet</span>
+                  <span class="choice-meta">+ 1.420 €</span>
+                </button>
+                <button type="button" class="choice-btn" data-cfg-paint="guards" aria-pressed="false">
+                  <span class="swatch-chip swatch-guards" aria-hidden="true"></span>
+                  <span class="choice-title">Rojo Guardia</span>
+                  <span class="choice-meta">Incluida</span>
+                </button>
+              </div>
+            </fieldset>
+
+            <fieldset class="control-group">
+              <legend class="control-label">Paquete técnico</legend>
+              <div class="choice-row choice-row-two">
+                <button type="button" class="choice-btn" data-cfg-pack="standard" aria-pressed="true">
+                  <span class="choice-title">Serie</span>
+                  <span class="choice-meta">Incluido</span>
+                </button>
+                <button type="button" class="choice-btn" data-cfg-pack="weissach" aria-pressed="false">
+                  <span class="choice-title">Weissach carbono</span>
+                  <span class="choice-meta">+ 18.400 €</span>
+                </button>
+              </div>
+            </fieldset>
+          </div>
+
+          <aside class="config-stage" aria-live="polite">
+            <div class="stage-preview">
+              <img
+                id="stage-image"
+                src="./images/hero-911-gt3.jpg"
+                alt="Vista previa de Porsche 911 GT3 en el Atelier"
+                width="1408"
+                height="768"
+              >
+            </div>
+            <div class="stage-paint-bar" id="stage-paint-bar" data-paint="crayon" aria-hidden="true"></div>
+            <div class="summary-header">
+              <h3 class="summary-model" id="summary-model">Porsche 911 GT3</h3>
+              <p class="summary-price" id="summary-price">232.350 €</p>
+            </div>
+            <dl class="summary-list">
+              <div class="summary-row">
+                <dt>Pintura seleccionada</dt>
+                <dd id="summary-paint">Crayón</dd>
+              </div>
+              <div class="summary-row">
+                <dt>Paquete</dt>
+                <dd id="summary-pack">Serie</dd>
+              </div>
+              <div class="summary-row">
+                <dt>Potencia declarada</dt>
+                <dd id="summary-power">510 CV</dd>
+              </div>
+              <div class="summary-row">
+                <dt>Peso DIN</dt>
+                <dd id="summary-weight">1.435 kg</dd>
+              </div>
+            </dl>
+            <button type="button" class="btn btn-primary" id="apply-config-btn">Adjuntar a mi visita</button>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicios" class="section" aria-labelledby="servicios-heading">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="servicios-heading" class="section-title">Experiencia de compra directa</h2>
+          <p class="section-note">Acompañamiento técnico desde la especificación inicial hasta la entrega final de llaves.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-item">
+            <h3 class="service-title">Entrega en showroom</h3>
+            <p class="service-copy">Presentación individual de tu unidad con recorrido completo por telemetría, modos de chasis y mantenimiento programado.</p>
+          </article>
+          <article class="service-item">
+            <h3 class="service-title">Porsche Exclusive Manufaktur</h3>
+            <p class="service-copy">Acceso a muestras físicas de cuero, costuras en contraste y colores Paint to Sample evaluados bajo luz natural.</p>
+          </article>
+          <article class="service-item">
+            <h3 class="service-title">Inspección certificada</h3>
+            <p class="service-copy">Cada unidad de entrega inmediata cuenta con historial verificado y garantía oficial directa de fábrica.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="visita" class="section booking-section" aria-labelledby="visita-heading">
+      <div class="container booking-grid">
+        <div class="booking-copy">
+          <h2 id="visita-heading" class="section-title">Agenda una visita privada</h2>
+          <p class="section-note">Reserva una sesión individual en el showroom para revisar el vehículo y confirmar tu configuración.</p>
+        </div>
+
+        <form id="booking-form" class="booking-form" novalidate>
+          <div class="field field-full">
+            <label for="booking-model">Modelo y configuración</label>
+            <select id="booking-model" name="model">
+              <option value="Porsche 911 GT3">Porsche 911 GT3</option>
+              <option value="Porsche Taycan Turbo GT">Porsche Taycan Turbo GT</option>
+              <option value="Porsche 718 Spyder RS">Porsche 718 Spyder RS</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="booking-name">Nombre completo</label>
+            <input id="booking-name" name="name" type="text" autocomplete="name" required placeholder="Ej. Carlos Mendoza">
+            <span class="field-error" id="error-name" aria-live="polite"></span>
+          </div>
+
+          <div class="field">
+            <label for="booking-email">Correo electrónico</label>
+            <input id="booking-email" name="email" type="email" autocomplete="email" required placeholder="nombre@correo.com">
+            <span class="field-error" id="error-email" aria-live="polite"></span>
+          </div>
+
+          <div class="field field-full">
+            <label for="booking-date">Fecha preferida</label>
+            <input id="booking-date" name="date" type="date" required>
+            <span class="field-error" id="error-date" aria-live="polite"></span>
+          </div>
+
+          <div class="field field-full">
+            <button type="submit" class="btn btn-primary" id="booking-submit">Confirmar cita</button>
+          </div>
+
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bar">
+      <a class="wordmark" href="#inicio">Zentrum Stuttgart</a>
+      <p class="footer-note">Showroom demostrativo creado combinando UI/UX Pro Max, Awesome DESIGN.md, Hallmark e Impeccable.</p>
+    </div>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
