@@ -760,7 +760,7 @@ export default function App() {
             Zentrum Stuttgart
           </span>
           <p className="text-sm">
-            Demo construida con React, Motion, React Three Fiber, Postprocessing, Lenis y DESIGN.md. Modelo 3D Porsche 911 (930) optimizado (CC-BY, Karol Miklas / demo-2022-porsche).
+            Demo construida con React, Motion, React Three Fiber, Postprocessing, Lenis y DESIGN.md. Modelo 3D Porsche 911 (992) GT3 RS por Black Snow (CC-BY-4.0).
           </p>
         </div>
       </footer>

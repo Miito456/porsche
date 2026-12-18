@@ -25,4 +25,5 @@ npm run build
 
 ## Créditos
 
-- Modelo 3D Porsche 911 (930) optimizado con Draco: Karol Miklas / `demo-2022-porsche` (CC-BY).
+- Modelo 3D Porsche 911 (992) GT3 RS optimizado con Draco: [Black Snow en Sketchfab](https://sketchfab.com/3d-models/porsche-gt3-rs-e738eae819c34d19a31dd066c45e0f3d) (CC-BY-4.0).
+
