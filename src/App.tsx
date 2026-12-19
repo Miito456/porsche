@@ -48,14 +48,37 @@ export default function App() {
   const [bookingSuccess, setBookingSuccess] = useState("");
   const [syncedFlash, setSyncedFlash] = useState(false);
 
-  // Smooth inertial scrolling via Lenis
+  // Smooth inertial scrolling via Lenis + synced deep-link hash/query jump
   useEffect(() => {
-    if (prefersReduced) return;
+    const params = new URLSearchParams(window.location.search);
+    const initialTargetId =
+      params.get("section") || window.location.hash.replace(/^#/, "");
+
+    if (prefersReduced) {
+      if (initialTargetId) {
+        const el = document.getElementById(initialTargetId);
+        if (el) {
+          const top = el.getBoundingClientRect().top + window.scrollY - 68;
+          window.scrollTo({ top: Math.max(0, top), behavior: "auto" });
+        }
+      }
+      return;
+    }
+
     const lenis = new Lenis({
       duration: 1.15,
       easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
       smoothWheel: true,
     });
+
+    if (initialTargetId) {
+      const el = document.getElementById(initialTargetId);
+      if (el) {
+        const extraOffset = initialTargetId === "experiencia-3d" ? 420 : -68;
+        lenis.scrollTo(el, { immediate: true, offset: extraOffset });
+      }
+    }
+
     let rafId = 0;
     const raf = (time: number) => {
       lenis.raf(time);
@@ -270,7 +293,7 @@ export default function App() {
         <section
           id="modelos"
           aria-labelledby="modelos-heading"
-          className="bg-[#f5f4f1] py-24 text-[#0e0e10]"
+          className="scroll-mt-[68px] bg-[#f5f4f1] py-24 text-[#0e0e10]"
         >
           <div className="mx-auto max-w-[1320px] px-6 md:px-12">
             <div className="flex flex-wrap items-end justify-between gap-6 border-b border-[#0e0e10] pb-8">
@@ -406,7 +429,7 @@ export default function App() {
         <section
           id="atelier"
           aria-labelledby="atelier-heading"
-          className="bg-[#0c0d0f] py-24 text-[#f5f4f1]"
+          className="scroll-mt-[68px] bg-[#0c0d0f] py-24 text-[#f5f4f1]"
         >
           <div className="mx-auto max-w-[1320px] px-6 md:px-12">
             <div className="flex flex-wrap items-end justify-between gap-6 border-b border-[#272a31] pb-8">
